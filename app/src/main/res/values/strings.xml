@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ashfall</string>
+    <string name="loading_game">Memuat Ashfall...</string>
+    <string name="webgl_error">WebGL tidak tersedia di perangkat ini.</string>
+</resources>

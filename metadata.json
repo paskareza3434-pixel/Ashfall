@@ -1,0 +1,6 @@
+{
+  "name": "Ashfall",
+  "description": "5v5 mobile tactical military FPS in a war-torn city powered by Three.js",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
